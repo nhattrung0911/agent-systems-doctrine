@@ -86,10 +86,49 @@ Then use:
 This repo is intended for:
 - architecture design reviews
 - AI agent system standardization
-- platform mapping for Dify, LangGraph, and similar systems
+- platform mapping for Dify, LangGraph, HiClaw, OpenClaw, and code-first SDKs
 - coder onboarding
 - AI-assisted implementation planning
 - ADR-backed evolution of doctrine
+
+## Quick Start
+
+1. Read `DOCTRINE.md` — understand the seven core axioms and topology constraints.
+2. Read `architecture/runtime-reference.md` — understand the runtime execution model.
+3. Select the platform mapping in `platforms/` that matches your target runtime.
+4. Run `checklists/design-review.md` before any implementation begins.
+5. File an ADR using `decisions/template-adr.md` for any topology or subagent proposal.
+
+This repo contains no runtime code. Quick start means doctrine orientation, not deployment.
+
+## Implementation Path
+
+1. Declare topology type: Strict DAG, Bounded Router, or Bounded Cyclic.
+2. Design the Deterministic Control Plane before the Cognitive Core.
+3. Define capability risk classes using `governance/action-risk-taxonomy.md`.
+4. Assign resource and permission boundaries using `governance/permission-boundaries.md`.
+5. Design skills using `skills/template-skill.md`.
+6. If a subagent is required, justify it with `subagents/template-subagent.md` and an ADR.
+7. Validate against `checklists/prod-readiness.md` before release.
+
+## When to Use
+
+Use this repo when:
+- designing a new AI agent system from scratch
+- reviewing an existing agent system for safety, governance, or observability gaps
+- standardizing agent architecture across teams or platforms
+- mapping agent concepts to Dify, LangGraph, HiClaw, OpenClaw, or a code-first SDK
+- evaluating whether a subagent topology is justified
+- preparing a production readiness review
+
+## When Not to Use
+
+Do not use this repo as:
+- a runtime library or SDK
+- a prompt template library
+- a tutorial for LLM basics
+- a vendor evaluation guide
+- a replacement for platform-specific implementation documentation
 
 ## Public Repo Conventions
 

@@ -6,3 +6,4 @@ Read order:
 2. `graph-topology-patterns.md`
 3. `state-lifecycle.md`
 4. `streaming-events.md`
+5. `cost-optimization.md`

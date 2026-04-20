@@ -1,5 +1,25 @@
 # Changelog
 
+## V3 Adoption and Cost Patch
+
+Added:
+- `architecture/cost-optimization.md`
+- `platforms/mapping-hiclaw.md`
+- `platforms/mapping-openclaw.md`
+- `platforms/mapping-openai-sdk.md`
+
+Amended:
+- `README.md` — added Quick Start, Implementation Path, When to Use, When Not to Use, updated platform list
+- `architecture/README.md` — added entry for `cost-optimization.md`
+- `CHANGELOG.md`
+
+Notes:
+- V1 foundation and DOCTRINE.md remain frozen.
+- V2 baseline unchanged.
+- Patch adds adoption guidance and API cost doctrine only.
+- All wording is model-agnostic.
+
+
 ## V2 Minimal Delta Patch
 
 Added:
