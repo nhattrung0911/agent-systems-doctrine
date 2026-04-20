@@ -1,6 +1,6 @@
 # AI Agent System Architecture Doctrine
 
-Current baseline: **V1 foundation + V2 minimal delta patch**.
+Current baseline: **V1 foundation + V2 minimal delta + adoption and cost doctrine patch**.
 
 ## System Purpose
 

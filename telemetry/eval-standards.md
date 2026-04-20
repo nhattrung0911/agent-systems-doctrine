@@ -55,5 +55,5 @@ Telemetry MUST track:
 - tool-selection error rates against configured operational baselines
 - compaction frequency and compaction-related regressions
 
-V3 Shadow Execution ADRs MUST be justified by empirical evidence showing that static evals do not adequately capture production drift.
+Shadow Execution ADRs MUST be justified by empirical evidence showing that static evals do not adequately capture production drift.
 

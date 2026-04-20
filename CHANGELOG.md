@@ -1,6 +1,6 @@
 # Changelog
 
-## V3 Adoption and Cost Patch
+## Adoption and Cost Doctrine Patch
 
 Added:
 - `architecture/cost-optimization.md`
@@ -9,14 +9,14 @@ Added:
 - `platforms/mapping-openai-sdk.md`
 
 Amended:
-- `README.md` — added Quick Start, Implementation Path, When to Use, When Not to Use, updated platform list
+- `README.md` — added Quick Start, Implementation Path, When to Use, When Not to Use; updated platform list
 - `architecture/README.md` — added entry for `cost-optimization.md`
 - `CHANGELOG.md`
 
 Notes:
-- V1 foundation and DOCTRINE.md remain frozen.
+- V1 foundation and `DOCTRINE.md` remain frozen.
 - V2 baseline unchanged.
-- Patch adds adoption guidance and API cost doctrine only.
+- This patch adds public adoption guidance and API cost governance doctrine only.
 - All wording is model-agnostic.
 
 
