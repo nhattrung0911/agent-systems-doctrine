@@ -57,3 +57,11 @@ Telemetry MUST track:
 
 Shadow Execution ADRs MUST be justified by empirical evidence showing that static evals do not adequately capture production drift.
 
+## Complexity Breakpoints
+
+- **Systemic ADR Trigger:** A systemic architecture review (ADR) is mandatory when two or more degradation signals breach their configured operational baselines over a configured operational review window.
+- **Signal: Routing Ambiguity:** Tool-selection error rate consistently exceeds the configured baseline.
+- **Signal: Context Exhaustion:** Context plane utilization approaches operational limits despite active compaction.
+- **Signal: Orchestration Bloat:** TTFB or cost-per-thread exceeds configured operational budgets due to routing or multi-step overhead.
+- **Signal: Subagent Proliferation:** The subagent graph exceeds the configured topology complexity baseline without proportional gains in task success rate.
+- **Signal: Instruction Overload:** The token ratio of Doctrine/Skill instructions to actual task data exceeds the configured instruction/task budget.

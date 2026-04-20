@@ -125,3 +125,10 @@ Compaction rules:
 4. Ledger integrity must survive partial failure.
 5. Runtime projections may be rebuilt from ledger + approved external reads.
 6. Checkpoint recovery must preserve `thread_id` continuity.
+
+## In-Flight Version Compatibility
+
+- **Immutable Initialization:** A `thread_id` MUST bind to the exact immutable artifact IDs of the Doctrine and Skills active at initialization. Acceptable examples include content hash, commit SHA, or immutable release artifact identifier.
+- **Ledger Recording:** These Doctrine/Skill artifact IDs MUST be permanently recorded in the Execution Ledger at the `run_started` event.
+- **Resumption Isolation:** Checkpoint resumptions MUST load the exact frozen artifacts bound to the `thread_id` in the ledger, ignoring upstream repository updates or `main` branch changes.
+- **Terminal Obsolescence:** If an upstream external capability changes in a way that renders a frozen Skill payload fundamentally broken, mid-flight migration is banned. The thread MUST terminate explicitly as `run_failed`, and any recovery MUST start as a new thread.
